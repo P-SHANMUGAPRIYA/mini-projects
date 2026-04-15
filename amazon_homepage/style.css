@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+    text-transform: capitalize;
+}
+
+.navbar {
+    width: 100%;
+    height: 80px;
+    background-color: rgba(0, 0, 8, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.border:hover {
+    border: 1.5px solid white;
+}
+
+.para1 {
+    color: rgb(206, 202, 202);
+    margin-left: 20px;
+}
+
+.icon {
+    color: #fff;
+    font-size: 25px;
+}
+
+.delivery {
+    color: #fff;
+    height: 90%;
+    padding-top: 10px;
+}
+
+.search .sel {
+    height: 50px;
+}
+
+.input {
+    height: 50px;
+    width: 400px;
+}
+
+
+.search i {
+    position: relative;
+    top: 5px;
+    padding: 12px;
+    font-size: 25px;
+    background-color: rgb(232, 153, 42);
+}
+
+.cart {
+    color: #fff;
+    height: 90%;
+    padding-top: 10px;
+}
+
+.para2 {
+    color: #fff;
+    margin-left: 20px;
+}
+
+.sign,
+.ro {
+    height: 80%;
+    padding-top: 10px;
+}
+
+.nav-bar-bottom {
+    height: 20px;
+    width: 100%;
+    background-color: rgba(3, 3, 12, 0.8);
+    padding: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+.nav-bar-bottom>a,
+.nav-bar-bottom>i {
+    text-decoration: none;
+    color: white;
+    height: 35px;
+    padding: 7px;
+}
+
+/* content*/
+.content {
+    position: relative;
+}
+
+.images {
+    height: 100vh;
+    width: 100%;
+    background-image: url('https://akm-img-a-in.tosshub.com/businesstoday/images/story/202309/untitled_-_2023-09-26t192219-sixteen_nine_1.jpg?size=948:533');
+    background-size: cover;
+
+}
+
+.content>p {
+    background-color: rgba(230, 115, 80, 0.7);
+    width: 90%;
+    position: absolute;
+    bottom: 10px;
+    padding: 15px;
+    left: 50px;
+    text-decoration: none;
+}
+
+/*images*/
+.imgs{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(3, 3, 12, 0.8);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+.box1 ,.box2 ,.box3 ,.box4 ,.box5 ,.box6{
+    height: 400px;
+    width: 350px;
+    padding: 10px;
+    background-color: antiquewhite;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.img1 {
+    height: 320px;
+    width: 99%;
+    background-image: url('https://images.unsplash.com/photo-1673241073608-fae56d662d5b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+}
+
+.img2 {
+    height: 320px;
+    width: 99%;
+    background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=958&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+}
+
+.img3 {
+    height: 320px;
+    width: 99%;
+    background-image: url('https://plus.unsplash.com/premium_photo-1679079456083-9f288e224e96?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+}
+
+.img4 {
+    height: 320px;
+    width: 99%;
+    background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+}
+
+.img5 {
+    height: 320px;
+    width: 99%;
+    background-image: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+}
+
+.img6 {
+    height: 320px;
+    width: 99%;
+    background-image: url('https://images.unsplash.com/photo-1589924691995-400dc9ecc119?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+}
+
+/*footer*/
+.back{
+    height: 30px;
+    width: 100%;
+    background-color:  rgba(3, 3, 12, 0.8);
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin: 5px;
+}
+
+.links{
+    height: 150px;
+    width: 100%;
+    background-color: rgba(0, 0, 8, 0.9);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.links a{
+    text-decoration: none;
+    color: #fff;
+    flex-direction: column;
+    
+}
+
+.one, .two, .three, .four{
+    flex-direction: row;
+}

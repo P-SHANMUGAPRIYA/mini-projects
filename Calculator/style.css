@@ -1,0 +1,47 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+}
+
+body {
+    width: 75vw;
+}
+
+
+.container {
+    width: 35vw !important;
+    background-color: #343434;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.display {
+    height: 15vh;
+    width: 32vw;
+    border-radius: 10px;
+    background-color: #d8f1a0;
+}
+
+.display>p {
+    font-size: 3.5rem;
+    text-align: end;
+    box-sizing: border-box;
+    padding-bottom: 15px;
+}
+
+.keypad {
+    padding: 15px;
+}
+
+.box {
+    height: 12vh;
+    width: 6.5vw;
+    margin-left: 5px;
+    font-size: 1.5rem !important;
+    color: #fffbdb !important;
+}
+
+.eval {
+    width: 14vw;
+}

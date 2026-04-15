@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoverboard</title>
+    <style>
+        * {
+            background-color: black;
+        }
+
+        .container {
+            height: 450px;
+            width: 400px;
+            background-color: rgb(26, 26, 27);
+            box-sizing: border-box;
+            display: flex;
+            padding: 10px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin: 0 auto;
+        }
+
+        .boxes {
+            height: 10px;
+            width: 10px;
+            margin: 2px;
+            background-color: rgb(93, 92, 92);
+            transition: background-color 2s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+    </div>
+
+    <script>
+        let body = document.querySelector(".container");
+
+        let count = 810;
+        for (let i = 0; i < count; i++) {
+            let box = document.createElement("div");
+            body.appendChild(box);
+            box.classList.add('boxes');
+            box.addEventListener('mouseover', () => {
+                box.style.backgroundColor = `rgb(${Math.floor(Math.random() * 255)},${Math.floor(Math.random() * 255)},${Math.floor(Math.random() * 255)})`
+            })
+            // box.addEventListener("mouseout", () => {
+            //     box.style.backgroundColor = 'grey';
+            //     box.style.transition = 'background-color 0.5s ease 0.5s'; 
+
+            // })
+        }
+
+
+
+
+
+    </script>
+</body>
+
+</html>

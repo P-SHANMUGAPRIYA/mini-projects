@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #613f75;
+        }
+
+        .container {
+            height: 100px;
+            width: 80vw;
+            margin: 250px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .container>button {
+            font-size: 2rem;
+            background-color: #F1D302;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <audio src=""></audio>
+        <button>alert</button>
+        <button>stab</button>
+        <button>notification</button>
+        <button>retro</button>
+        <button>vinyl</button>
+        <button>applause</button>
+    </div>
+
+    <script>
+        let btn=document.querySelectorAll("button");
+        let audio=document.querySelector("audio");
+        let sound=["alerte.mp3","stab.mp3","notification.mp3","retro.wav","vinyl.mp3","applause.wav"]
+        btn.forEach((a,b)=>{
+            a.addEventListener('click',()=>{
+                audio.src=sound[b]
+                audio.play();
+            })
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+*{
+    color: white;
+    font-family: poppins sans-serif;
+    font-style:oblique;
+    font-size: 20px;
+    overflow: hidden;
+}
+body{
+    background-image: url(https://images.pexels.com/photos/7601412/pexels-photo-7601412.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2);
+    
+}
+/* .outer{
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background-size: cover;
+    background-image: url("https://d4t7t8y8xqo0t.cloudfront.net/resized/750X436/eazytrendz/1758/trend20180213071020.jpg");
+    
+} */
+
+.nav{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    gap: 20px;   
+}
+.nav span{
+    font-size: 30px;
+    padding: 10px;
+}
+
+.nav ul{
+    margin-left: 200px;
+}
+.nav li{
+    display: inline-block;
+    text-align: right;
+    margin-left: 30px;
+
+}
+.nav li:hover{
+    border-bottom: 2px solid rgba(245, 245, 12, 0.943);
+    color: rgba(245, 245, 12, 0.943);
+    cursor: pointer;
+}
+.main-cont{
+    height: 170px;
+    width: 500px;
+    margin-left: 350px;
+    /* background-color: rgb(145, 115, 76, 0.2); */
+    text-align: center;
+    
+}
+.main-cont h1{
+    font-size: 30px;
+    font-style: italic;
+}
+.main-cont button, .dish button{
+    height: 50px;
+    background-color: rgba(245, 245, 12, 0.943);
+    color: black;
+
+}
+.dish{
+    background-color: rgb(145, 115, 76, 0.2);
+   display: flex;
+   flex-direction: row;
+   position: relative;
+   margin-top: 20px;
+   margin-left: 70px;
+   height: 350px;
+   width: 1000px;
+   padding: 30px;
+   text-align: center;
+}
+.dish h2{
+    position: relative;
+    bottom: 45px;
+    left: 500px;
+    
+}
+.dish1, .dish2, .dish3{
+    margin-left: 10px;
+    padding-top: 20px;
+}

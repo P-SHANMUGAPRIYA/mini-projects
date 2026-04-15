@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #F6AE2D;
+        }
+        div{
+            height: 240px;
+            width: 200px;
+            margin: 200px auto;
+            position: relative;
+        }
+        div::after{
+            content: "";
+            height: 0px;
+            width: 0px;
+            position: absolute;
+            top: 50%;
+            bottom: 0;
+            border-right: 60px solid transparent;
+            border-left: 60px solid transparent;
+            border-bottom: 120px solid;
+            border-bottom-color: #2f4858;
+            animation: rotateA 1s  1s infinite ;
+            transform-origin: top;
+        }
+        div::before{
+            content: "";
+            height: 0px;
+            width: 0px;
+            position: absolute;
+            top: 0%;
+            bottom: 0;
+            border-right: 60px solid transparent;
+            border-left: 60px solid transparent;
+            border-top: 120px solid #2f4858;
+            animation: rotateB 1s  1s infinite;
+            transform-origin: bottom;
+        }
+
+        @keyframes rotateA{
+            0%{
+                transform: rotate(0deg);
+            }
+            50%{
+                transform: rotate(180deg)
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes rotateB{
+            0%{
+                transform: rotate(0deg);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

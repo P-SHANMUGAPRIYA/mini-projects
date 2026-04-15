@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            border: 0px;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .container {
+            height: 600px;
+            width: 500px;
+            position: relative;
+            margin: 0 auto;
+        }
+
+        .clock {
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            /* background-image: url('https://w7.pngwing.com/pngs/268/342/png-transparent-clock-face-alarm-clocks-roman-numerals-clock-angle-white-text-thumbnail.png');
+            background-size: cover; */
+            position: relative;
+            margin: 0% auto;
+        }
+
+        .clock::after {
+            content: "";
+            height: 5px;
+            width: 100px;
+            position: absolute;
+            background-color: rgb(100, 110, 107);
+            left: 50%;
+            top: 50%;
+            border-radius: 30px;
+            transform: rotate(-90deg);
+            animation-duration: 10s;
+            transform-origin: left;
+            animation-name: clock;
+            animation-iteration-count: infinite;
+
+        }
+
+        .clock::before {
+            content: "";
+            height: 5px;
+            width: 80px;
+            position: absolute;
+            background-color: rgb(100, 110, 107);
+            left: 10%;
+            top: 50%;
+            border-radius: 30px;
+            animation-name: minutes;
+            transform: rotate(-90deg);
+            transform-origin: right;
+            animation-name: clock;
+            animation-duration: 60s;
+            animation-iteration-count: infinite;
+
+        }
+
+        #center {
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            background-color: gainsboro;
+            position: absolute;
+            left: 48%;
+            top: 49%;
+            z-index: 2;
+
+        }
+
+        button {
+            padding: 7px;
+            width: 80px;
+            font-size: 30px;
+            margin: 100px 40%;
+        }
+        p{
+            position: relative;
+            top: 100%;
+            left: 30%;
+        }
+        .time{
+            padding: 50px;
+            background: rgba(235, 0, 255, 0.11);
+            font-weight: 900;
+            font-size: 30px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .time>span::after{
+            content: "";
+            font-size: 16px;
+            position: absolute;
+            bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+        #hrs::after{
+            content: 'hours';
+        }
+        #min::after{
+            content: 'minutes';
+        }
+        #sec::after{
+            content: 'seconds';
+        }
+
+        @keyframes clock {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+    <div class="container">
+        <button onclick="ch()">dark</button>
+        <div class="clock">
+            <span id="center"></span>
+            <p></p>
+        </div>
+
+        <div class="time">
+            <span id="hrs">00</span>
+            <span>:</span>
+            <span id="min">00</span>
+            <span>:</span>
+            <span id="sec">00</span>
+        </div>
+
+    </div>
+
+    <script>
+        let btn = document.querySelector("button")
+        let body = document.querySelector("body")
+        let para = document.querySelector('p')
+        let hrs = document.getElementById('hrs')
+        let mins = document.getElementById('min')
+        let secs = document.getElementById('sec')
+
+        function ch() {
+            if (btn.innerText == "light") {
+                body.style.backgroundColor = "white"
+                para.style.color="black"
+                btn.innerText = "dark"
+                body.style.color="black"
+            }
+            else {
+                body.style.backgroundColor = "black"
+                para.style.color="white"
+                btn.innerText = "light"
+                body.style.color="white"
+            }
+        }
+
+        setInterval(()=>{
+            let time = new Date();
+            hrs.innerHTML=(time.getHours()<10?'0':"") +time.getHours();
+            mins.innerHTML=(time.getMinutes()<10?'0':"") +time.getMinutes()
+            secs.innerHTML=(time.getSeconds()<10?'0':"")+time.getSeconds()
+
+        },1000)
+
+        
+    </script>
+</body>
+
+</html>

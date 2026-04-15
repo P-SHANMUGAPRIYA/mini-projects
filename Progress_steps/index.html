@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+background-color: rgb(103, 79, 125);
+        }
+        div{
+            height: 200px;
+            width: 700px;
+            background-color: #f9edcc;
+            box-sizing: border-box;
+            padding-left: 50px;
+            margin: 100px auto;
+        }
+        span{
+            margin-left: 150px;
+            display: inline-block;
+            background-color: rgb(180, 179, 179);
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        p{
+            padding: 10px;
+            border: 3px solid #f3ffe1;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            display: inline-block;
+            margin: 50px;
+            text-align: center;
+            position: relative;
+            transition: 2s ease;
+        }
+        p.active{
+            border-color: #ea2b1f;
+        }
+        p::after{
+            content: "";
+            position: absolute;
+            height: 3px;
+            width: 109px;
+            border-radius: 5%;
+            top: 50%;
+            left: 40px;
+            background-color: #f3ffe1;
+            transition: 1s ease-in;
+
+        }
+        p.active::after{
+            background-color: #ea2b1f;
+        }
+        p:nth-child(4)::after{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div>
+    <p>1</p>
+    <p>2</p>
+    <p>3</p>
+    <p>4</p><br>
+    <span id="pre">prev</span>
+    <span id="next">Next</span>
+</div>
+
+<script>
+    let circle=document.querySelectorAll("p");
+    let prebtn=document.querySelector("#pre");
+    let nextbtn=document.querySelector("#next");
+    let active=0;
+
+   nextbtn.addEventListener('click',()=>{
+    if(active<circle.length){
+        active++;
+        update()
+    }
+   })
+
+   prebtn.addEventListener('click',()=>{
+    if(active>0){
+        active--;
+        update()
+    }
+   })
+
+   function update(){
+    circle.forEach((x,y)=>{
+        if(y<active){
+            x.classList.add('active')
+        }
+        else{
+            x.classList.remove('active')
+        }
+    })
+   }
+</script>
+</body>
+</html>

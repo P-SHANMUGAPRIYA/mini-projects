@@ -1,0 +1,46 @@
+.outer{
+    height: 650px;
+    width: 850px;
+    background-color: rgb(49, 11, 11);
+    margin: 0 auto;
+}
+h1{
+    color: white;
+    margin: 15px 370px;
+}
+section{
+    display: inline-flex;
+    margin-top: 50px;
+    margin-left: 75px;
+    height: 180px;
+    width: 180px;
+    transform: rotate(45deg);
+    background-color: grey;
+    position: relative;
+}
+section:hover{
+    transform: rotate(-45deg) scale(1.2);
+}
+.row2{
+    left: 130px ;
+    bottom: 85px;
+    background-image:url(https://i.pinimg.com/236x/4e/0e/9f/4e0e9f0b363b45e0221d8b552ad4b1ce.jpg);
+    background-size: cover;
+}
+.row3{
+    right: 260px;
+    top: 70px;
+    background-image:url(https://c8.alamy.com/comp/2WJBP7P/close-up-of-a-purple-zinnia-with-a-yellow-center-and-white-tipped-petals-on-a-dark-background-2WJBP7P.jpg);
+    background-size: cover;
+}
+.row4{
+    top: -163px;
+    background-image:url(https://i.pinimg.com/236x/4e/0e/9f/4e0e9f0b363b45e0221d8b552ad4b1ce.jpg);
+    background-size: cover;
+}
+.row5{
+    left: 260px;
+    bottom: 165px;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-N6m-ORvSM8nRKgJNbOXb4k1L2aJ9dKhSCQ&s);
+    background-size: cover;
+}
